@@ -1,6 +1,6 @@
 <h1 align="left">Nathan Pollini</h1>
 
-<p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Barlow+Condensed&weight=700&size=32&pause=1000&color=E5202D&center=true&vCenter=true&width=600&lines=IT+Infrastructure+%26+Systems+Apprentice;I+built+my+own+browser+in+Rust;My+house+speaks+Italian;Verified+by+Anthropic+for+security+work" alt="IT Infrastructure and Systems Apprentice. I built my own browser in Rust. My house speaks Italian. Verified by Anthropic for security work." /></a></p>
+<p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Barlow+Condensed&weight=700&size=32&pause=1000&color=E5202D&center=true&vCenter=true&width=600&lines=IT+Infrastructure+%26+Systems+Apprentice alt="IT Infrastructure and Systems Apprentice. I built my own browser in Rust. My house speaks Italian. Verified by Anthropic for security work." /></a></p>
 
 <p align="left">
   IT infrastructure &amp; systems — apprentice, Ticino (Switzerland)<br>
